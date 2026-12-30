@@ -3,14 +3,57 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Joey Yung</title>
-<style>body{font-family:system-ui,-apple-system,sans-serif;margin:0;display:flex;min-height:100vh;align-items:center;justify-content:center;background:#f6f8fa;color:#1f2328}main{text-align:center;padding:2rem}h1{font-size:2.5rem;margin:0 0 1rem}p{color:#57606a}</style>
+<title>Joey Yung · 个人主页</title>
+<meta name="description" content="Joey Yung 的个人主页">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:#f8fafc;background:radial-gradient(900px 500px at 15% 0%,rgba(168,85,247,.45),transparent 60%),radial-gradient(800px 500px at 90% 20%,rgba(14,165,233,.35),transparent 60%),linear-gradient(135deg,#020617 0%,#111827 45%,#312e81 100%)}
+.wrap{width:min(1080px,100%);margin:0 auto;padding:28px 20px 56px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:10px 0 36px}
+.logo{font-weight:800;letter-spacing:.04em}
+.navlinks{display:flex;gap:18px;flex-wrap:wrap}
+.navlinks a{color:#cbd5e1;text-decoration:none;font-size:15px}
+.navlinks a:hover{color:#fff}
+.hero{text-align:center;padding:56px 16px 42px}
+.avatar{width:92px;height:92px;margin:0 auto 22px;display:grid;place-items:center;border-radius:50%;font-size:34px;font-weight:800;background:linear-gradient(135deg,#f472b6,#a855f7 55%,#38bdf8);box-shadow:0 18px 50px rgba(168,85,247,.45);border:3px solid rgba(255,255,255,.35)}
+.eyebrow{color:#c4b5fd;letter-spacing:.28em;font-size:13px;font-weight:700;margin:0 0 14px}
+h1{margin:0;font-size:clamp(52px,10vw,104px);line-height:1.02;letter-spacing:-.04em;background:linear-gradient(90deg,#fff,#e9d5ff 45%,#7dd3fc);-webkit-background-clip:text;background-clip:text;color:transparent}
+.welcome{margin:22px auto 0;max-width:640px;color:#e2e8f0;font-size:clamp(18px,3vw,24px);line-height:1.7}
+.sub{margin:10px auto 0;color:#94a3b8;line-height:1.7}
+.actions{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:32px}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;text-decoration:none;font-weight:700;color:#fff;background:linear-gradient(90deg,#ec4899,#8b5cf6);box-shadow:0 12px 32px rgba(236,72,153,.35)}
+.btn.ghost{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);box-shadow:none}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:22px;padding:26px;backdrop-filter:blur(14px);box-shadow:0 18px 45px rgba(0,0,0,.28)}
+.card .icon{font-size:30px;margin-bottom:14px}
+.card h2{margin:0 0 10px;font-size:21px}
+.card p{margin:0;color:#cbd5e1;line-height:1.75}
+.about{margin-top:18px;text-align:center}
+.about p{max-width:760px;margin:0 auto}
+footer{text-align:center;color:#94a3b8;padding-top:38px;font-size:14px;line-height:1.8}
+footer a{color:#c4b5fd;text-decoration:none}
+@media (max-width:760px){.wrap{padding:20px 16px 44px}nav{align-items:flex-start;flex-direction:column;padding-bottom:18px}.hero{padding:38px 4px 30px}.avatar{width:78px;height:78px;font-size:29px}.cards{grid-template-columns:1fr}.card{padding:22px}.actions .btn{width:100%;text-align:center}}
+</style>
 </head>
 <body>
-<main>
+<div class="wrap">
+<nav><div class="logo">JOEY YUNG</div><div class="navlinks"><a href="#about">关于我</a><a href="#cards">小卡片</a><a href="https://github.com/bcszxldjj/joeyyung-site">GitHub</a></div></nav>
+<header class="hero">
+<div class="avatar" aria-hidden="true">JY</div>
+<p class="eyebrow">WELCOME TO MY SPACE</p>
 <h1>Joey Yung</h1>
-<p>欢迎来到我的主页。</p>
-<p>joeyyung.ccwu.cc</p>
-</main>
+<p class="welcome">欢迎来到我的个人主页 ✨</p>
+<p class="sub">这里记录生活、兴趣与想法，愿每一次到访，都能遇见一点光。</p>
+<div class="actions"><a class="btn" href="#about">认识一下</a><a class="btn ghost" href="https://joeyyung.ccwu.cc">joeyyung.ccwu.cc</a></div>
+</header>
+<section class="cards" id="cards">
+<article class="card"><div class="icon">🌙</div><h2>关于我</h2><p>喜欢安静的夜晚、好听的歌，和把平凡日子过得闪闪发光。</p></article>
+<article class="card"><div class="icon">🎵</div><h2>热爱</h2><p>音乐、旅行、摄影与新鲜事物，都是生活里的小小灵感。</p></article>
+<article class="card"><div class="icon">💌</div><h2>联系</h2><p>欢迎通过 GitHub 与我联系，一起分享有趣的想法。</p></article>
+</section>
+<section class="card about" id="about"><h2>你好，我是 Joey Yung</h2><p>这是我的小小网络角落。未来会在这里慢慢更新照片、文字与作品，感谢你路过并停留。</p></section>
+<footer>© Joey Yung · <a href="https://joeyyung.ccwu.cc">joeyyung.ccwu.cc</a><br>Powered by GitHub Pages</footer>
+</div>
 </body>
 </html>
